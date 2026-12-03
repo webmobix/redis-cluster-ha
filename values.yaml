@@ -231,4 +231,3 @@ hostPath:
 haproxy:
   image: haproxy:2.9-alpine
   replicas: 2
-  nodeport: 30353
